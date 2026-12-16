@@ -1,0 +1,16 @@
+{
+  "name": "抓準時機扭蛋機",
+  "short_name": "扭蛋機",
+  "description": "霓虹街機風扭蛋機小遊戲",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0d2b",
+  "theme_color": "#0b0d2b",
+  "icons": [
+    { "src": "assets/web/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/web/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
