@@ -1,0 +1,6 @@
+# 只上傳遊戲本體，工具、設計稿、原始大圖不上傳
+tools/
+design/
+prompt-*.md
+assets/*
+!assets/web/
